@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | Achmad Caesar Ramadhan | 241401011 | @Ahmadmapple |
 | 2 | Farhan Ananda Muchti Harahap | 241401062 | @Hannn2005 |
-| 3 | Nama Anggota 3 | NIM Anggota 3 | @username3 |
+| 3 | AHMAD ZAHRAN SYAUQI | 241401092 | ahmadzahnransyauqi |
 | 4 | Marcello Frans Mardohae Pakpahan | 241401104 | @Marcello-FM |
 
 
