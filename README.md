@@ -8,7 +8,7 @@
 | 1 | Achmad Caesar Ramadhan | 241401011 | @Ahmadmapple |
 | 2 | Farhan Ananda Muchti Harahap | 241401062 | @Hannn2005 |
 | 3 | Nama Anggota 3 | NIM Anggota 3 | @username3 |
-| 4 | Nama Anggota 4 | NIM Anggota 4 | @username4 |
+| 4 | Marcello Frans Mardohae Pakpahan | 241401104 | @Marcello-FM |
 
 
 ## Cara Menjalankan
