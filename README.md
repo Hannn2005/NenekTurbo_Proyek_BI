@@ -7,7 +7,7 @@
 |---|---|---|---|
 | 1 | Nama Anggota 1 | NIM Anggota 1 | @username1 |
 | 2 | Farhan Ananda Muchti Harahap | 241401062 | @Hannn2005 |
-| 3 | Nama Anggota 3 | NIM Anggota 3 | @username3 |
+| 3 | AHMAD ZAHRAN SYAUQI | 241401092 | ahmadzahnransyauqi |
 | 4 | Nama Anggota 4 | NIM Anggota 4 | @username4 |
 
 
