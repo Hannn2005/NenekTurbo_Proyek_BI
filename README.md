@@ -1,21 +1,31 @@
 # Tugas Akhir Dashboard Business Intelligence
 
 
-## Cara jalanin
+## Identitas Kelompok
 
-### 1. install dependency
+| No | Nama | NIM | Nama Akun Github |
+|---|---|---|---|
+| 1 | Nama Anggota 1 | NIM Anggota 1 | @username1 |
+| 2 | Farhan Ananda Muchti Harahap | 241401062 | @Hannn2005 |
+| 3 | Nama Anggota 3 | NIM Anggota 3 | @username3 |
+| 4 | Nama Anggota 4 | NIM Anggota 4 | @username4 |
+
+
+## Cara Menjalankan
+
+### 1. Install dependency
 
 ```
 npm install react-router-dom tailwindcss @tailwindcss/vite recharts react-force-graph-2d
 ```
 
-### 2. setup tailwind klen
+### 2. Setup tailwindcss
 
 ```
 https://tailwindcss.com/docs/installation/using-vite
 ```
 
-### 3. jalankan 
+### 3. Jalankan 
 
 ```
 npm run dev 
