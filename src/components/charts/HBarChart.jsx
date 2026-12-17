@@ -1,9 +1,8 @@
 import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip } from "recharts";
 
-/** Bar chart horizontal generik (genre, rate, ranking artis). */
 export default function HBarChart({ data, categoryKey, valueKey, name, fill = "#6366f1", domain }) {
   return (
-    <div style={{ height: Math.max(448, data.length * 28) }}>
+    <div style={{ height: Math.max(448, data.length * 40) }}>
       <ResponsiveContainer>
         <BarChart data={data} layout="vertical" margin={{ left: 40 }}>
           <CartesianGrid strokeDasharray="3 3" />
