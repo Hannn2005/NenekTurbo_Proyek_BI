@@ -9,10 +9,6 @@ const addTo = (map, key, val) => {
   map.get(key).add(val);
 };
 
-/**
- * Membaca MC1_graph.json (format networkx node_link_data) apa adanya,
- * lalu menghitung agregat untuk dashboard. Dataset sumber tidak dimodifikasi.
- */
 export function processGraph(raw) {
   const nodes = new Map();
   for (const n of raw.nodes) {
@@ -27,7 +23,7 @@ export function processGraph(raw) {
   }
   const links = raw.links.map((l) => ({ source: l.source, target: l.target, type: l["Edge Type"] }));
 
-  // 1) Agregat tahun x genre (hanya Song & Album)
+ 
   const agg = new Map();
   for (const n of nodes.values()) {
     if (WORK.has(n.type) && n.year && n.genre) {
@@ -40,7 +36,6 @@ export function processGraph(raw) {
   }
   const yg = [...agg.values()];
 
-  // 2) Statistik relasi, pengaruh, kredit artis, dan label
   const edgeTypes = {};
   const inf = new Map();
   const credits = new Map();

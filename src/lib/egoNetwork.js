@@ -1,4 +1,3 @@
-/** Bangun ego network (BFS) di sekitar node `focus` dengan batas jumlah node. */
 export function buildEgo(nodes, links, focus, hops, types, cap = 300) {
   if (focus == null || !nodes.has(focus)) return { nodes: [], links: [] };
   const adj = new Map();
@@ -28,7 +27,6 @@ export function buildEgo(nodes, links, focus, hops, types, cap = 300) {
     }
     frontier = next;
   }
-  // salin objek: react-force-graph memutasi source/target menjadi referensi node
   return {
     nodes: [...seen].map((id) => ({ ...nodes.get(id) })),
     links: [...keep].filter((l) => seen.has(l.source) && seen.has(l.target)).map((l) => ({ ...l })),

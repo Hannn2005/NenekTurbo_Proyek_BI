@@ -21,7 +21,20 @@ export default function EgoGraph({ data, onNodeClick }) {
         backgroundColor="#0f172a"
         nodeColor={(n) => TYPE_COLOR[n.type]}
         nodeRelSize={5}
-        nodeLabel={(n) => `${n.name} (${n.type}${n.genre ? ", " + n.genre : ""}${n.year ? ", " + n.year : ""})`}
+        nodeLabel={(n) =>
+          `${n.name} (${n.type}${n.genre ? ", " + n.genre : ""}${n.year ? ", " + n.year : ""})` +
+          (n.type === "Song" || n.type === "Album" ? (n.notable ? " ★ Notable" : " · Tidak notable") : "")
+        }
+        nodeCanvasObjectMode={() => "after"}
+        nodeCanvasObject={(n, ctx) => {
+          const isWork = n.type === "Song" || n.type === "Album";
+          if (!isWork || n.notable) return;      // cincin hanya untuk karya yang TIDAK notable
+          ctx.beginPath();
+          ctx.arc(n.x, n.y, 7, 0, 2 * Math.PI);  // radius node = 5, jadi cincin 7
+          ctx.strokeStyle = "#f8fafc";           // putih
+          ctx.lineWidth = 1.5;
+          ctx.stroke();
+        }}
         linkLabel="type"
         linkColor={() => "rgba(148,163,184,.5)"}
         linkDirectionalArrowLength={4}
